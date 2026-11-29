@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T21:14:07Z",
+ "generated_at": "2026-11-29T21:36:14Z",
  "weights": {
   "map": 0.9879,
-  "syn": 0.5038,
-  "ctr": 0.8297
+  "syn": 0.5036,
+  "ctr": 0.8299
  },
  "test_day": "2026-11-29",
  "test_games": 80000,
- "train_games": 34972910,
+ "train_games": 34982807,
  "calibrated": {
   "log_loss": 0.6614,
   "accuracy": 0.5971,
@@ -15,7 +15,7 @@
  },
  "uncalibrated": {
   "log_loss": 0.6635,
-  "accuracy": 0.5967,
+  "accuracy": 0.5966,
   "brier": 0.2356
  },
  "coin_flip": {
