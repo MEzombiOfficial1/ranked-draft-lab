@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:52:29Z",
+ "generated_at": "2026-11-30T12:53:06Z",
  "weights": {
   "map": 0.9637,
   "syn": 0.3847,
@@ -7,10 +7,10 @@
  },
  "test_day": "2026-11-30",
  "test_games": 80000,
- "train_games": 37033899,
+ "train_games": 37035595,
  "calibrated": {
   "log_loss": 0.6651,
-  "accuracy": 0.593,
+  "accuracy": 0.5931,
   "brier": 0.2364
  },
  "uncalibrated": {
