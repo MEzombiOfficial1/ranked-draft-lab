@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T05:48:32Z",
+ "generated_at": "2026-12-18T06:41:40Z",
  "weights": {
   "map": 1.0235,
-  "syn": 0.4109,
+  "syn": 0.4108,
   "ctr": 0.7784
  },
  "test_day": "2026-12-18",
  "test_games": 80000,
- "train_games": 35281053,
+ "train_games": 35281436,
  "calibrated": {
   "log_loss": 0.6607,
   "accuracy": 0.5975,
