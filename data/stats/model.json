@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T02:09:30Z",
+ "generated_at": "2026-12-18T03:03:41Z",
  "weights": {
-  "map": 1.0383,
-  "syn": 0.3936,
-  "ctr": 0.8316
+  "map": 1.0278,
+  "syn": 0.4012,
+  "ctr": 0.8148
  },
  "test_day": "2026-12-18",
- "test_games": 27898,
- "train_games": 36678610,
+ "test_games": 61528,
+ "train_games": 36740853,
  "calibrated": {
-  "log_loss": 0.6596,
-  "accuracy": 0.5984,
-  "brier": 0.2339
+  "log_loss": 0.6601,
+  "accuracy": 0.5979,
+  "brier": 0.2342
  },
  "uncalibrated": {
-  "log_loss": 0.6635,
-  "accuracy": 0.5946,
-  "brier": 0.2356
+  "log_loss": 0.664,
+  "accuracy": 0.5943,
+  "brier": 0.2358
  },
  "coin_flip": {
   "log_loss": 0.6931,
